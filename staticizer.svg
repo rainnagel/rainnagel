@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="216" viewBox="0 0 1080 216" role="img" aria-labelledby="title">
+<title id="title">PPT Staticizer · Python  /  PPTX</title>
+<defs>
+ <pattern id="dot" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#49817f" opacity=".33"/></pattern>
+ <linearGradient id="lens" x2="1" y2=".35"><stop stop-color="#7abfb4"/><stop offset=".46" stop-color="#f6fffa"/><stop offset="1" stop-color="#71bbbc"/></linearGradient>
+ <clipPath id="box"><rect width="1080" height="216" rx="21"/></clipPath>
+</defs>
+<g clip-path="url(#box)">
+  <rect width="1080" height="216" fill="#e4edf7"/>
+  <path d="M556 0H1080V216H556Z" fill="url(#dot)"/>
+  <g font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" fill="#102f37">
+    <text x="49" y="97" font-size="59" font-weight="650" letter-spacing="-1.9">PPT Staticizer</text>
+    <text x="51" y="155" font-size="32" font-weight="500" fill="#2d5962">Python  /  PPTX</text>
+  </g>
+  <g transform="translate(654 50) scale(.82) skewY(-10)">
+    <g transform="translate(0 78)"><rect width="208" height="110" rx="10" fill="#265366"/><rect width="208" height="104" rx="10" fill="#84adbc"/></g>
+    <g transform="translate(27 42)"><rect width="208" height="110" rx="10" fill="#27646d"/><rect width="208" height="104" rx="10" fill="#79c0b8"/></g>
+    <g transform="translate(54 6)"><rect width="208" height="110" rx="10" fill="#35948f"/><rect width="208" height="104" rx="10" stroke="#629d99" stroke-width="2" fill="#fcfffe"/>
+    <path d="M18 23H95" stroke="#103b43" stroke-width="9"/><path d="M18 45H81M18 57H72M18 69H91" stroke="#85a8ac" stroke-width="5"/>
+    <path d="M112 83 148 18 182 83Z" fill="#bee4e0" stroke="#367774" stroke-width="2"/>
+    <path d="M102 55 162 48" stroke="#bc8b37" stroke-width="3"/><path d="M162 48 199 44 199 57Z" fill="#d17645"/><path d="M162 48 199 57 199 70Z" fill="#047f80"/></g>
+  </g>
+  <g transform="translate(961 106)" fill="none" stroke="#245b67" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M0-20V10M-12-2 0 10 12-2M-21 12V23H21V12"/></g>
+</g></svg>

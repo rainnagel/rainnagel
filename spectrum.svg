@@ -1,41 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 250" width="1050" height="250" role="img" aria-label="rainnagel — Optics and code">
-  <defs>
-    <linearGradient id="glass" x1="0" y1="0" x2=".9" y2="1">
-      <stop stop-color="#ddfff5" stop-opacity=".83"/>
-      <stop offset=".66" stop-color="#b3dfd6" stop-opacity=".09"/>
-      <stop offset="1" stop-color="#95d5c8" stop-opacity=".55"/>
-    </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#84b6ac" opacity=".24"/>
-    </pattern>
-  </defs>
-  <rect width="1050" height="250" rx="16" fill="#0b2827"/>
-  <path fill="url(#grid)" d="M395 0H1050V237H395Z"/>
-  <g fill="none" stroke="#76b7a4" opacity=".43">
-    <circle cx="685" cy="116" r="95"/>
-    <circle cx="685" cy="116" r="118" stroke-dasharray="2 7"/>
-    <path d="M685 8V218M485 113H1030" stroke-dasharray="6 5"/>
-    <path d="M38 226v-10 M56 226v-4 M74 226v-4 M92 226v-4 M110 226v-4 M128 226v-10 M146 226v-4 M164 226v-4 M182 226v-4 M200 226v-4 M218 226v-10 M236 226v-4 M254 226v-4 M272 226v-4 M290 226v-4 M308 226v-10 M326 226v-4 M344 226v-4 M362 226v-4 M380 226v-4 M398 226v-10 M416 226v-4 M434 226v-4 M452 226v-4 M470 226v-4 M488 226v-10 M506 226v-4 M524 226v-4 M542 226v-4 M560 226v-4 M578 226v-10 M596 226v-4 M614 226v-4 M632 226v-4 M650 226v-4 M668 226v-10 M686 226v-4 M704 226v-4 M722 226v-4 M740 226v-4 M758 226v-10 M776 226v-4 M794 226v-4 M812 226v-4 M830 226v-4 M848 226v-10 M866 226v-4 M884 226v-4 M902 226v-4 M920 226v-4 M938 226v-10 M956 226v-4 M974 226v-4 M992 226v-4 M1010 226v-4"/>
-  </g>
-  <g stroke="#b9f3e4" stroke-linejoin="round">
-    <path d="M568 194L677 33 720 19 611 180Z" fill="#356b64"/>
-    <path d="M677 33L720 19 826 180 782 194Z" fill="#244945"/>
-    <path d="M568 194L677 33 782 194Z" fill="url(#glass)" stroke-width="2"/>
-    <path d="M568 194L611 180H826" fill="none" opacity=".55"/>
-  </g>
-  <path fill="#fff3ce" d="M428 91L635 94 762 103V113L635 100Z"/>
-  <g opacity=".96">
-    <path fill="#f4836b" d="M762 103L1050 110V124.5L762 104.5Z"/>
-    <path fill="#ffae61" d="M762 104.25L1050 124V138.5L762 105.75Z"/>
-    <path fill="#f5d46d" d="M762 105.5L1050 138V152.5L762 107Z"/>
-    <path fill="#b3db88" d="M762 106.75L1050 152V166.5L762 108.25Z"/>
-    <path fill="#62dcc4" d="M762 108L1050 166V180.5L762 109.5Z"/>
-    <path fill="#63bce1" d="M762 109.25L1050 180V194.5L762 110.75Z"/>
-    <path fill="#92a9f2" d="M762 110.5L1050 194V208.5L762 112Z"/>
-    <path fill="#b995ec" d="M762 111.75L1050 208V222.5L762 113.25Z"/>
-  </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="43" y="126" font-size="82" font-weight="650" letter-spacing="-4" fill="#effbf5">rainnagel</text>
-    <text x="48" y="169" font-size="23" letter-spacing="1.2" fill="#aad6cd">Optics and code</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="326" viewBox="0 0 1080 326" role="img" aria-labelledby="title">
+<title id="title">rainnagel · Optics and code</title>
+<defs>
+  <linearGradient id="bg" x2=".97" y2=".35"><stop stop-color="#0a2027"/><stop offset=".53" stop-color="#0b2931"/><stop offset="1" stop-color="#06151e"/></linearGradient>
+  <linearGradient id="left" x1=".25" y1=".1" x2=".6" y2="1"><stop stop-color="#efffff"/><stop offset=".53" stop-color="#71bac0"/><stop offset="1" stop-color="#205366"/></linearGradient>
+  <linearGradient id="right" x1=".72" y1="0" x2=".17" y2=".9"><stop stop-color="#77b3bf"/><stop offset=".53" stop-color="#407a87"/><stop offset="1" stop-color="#183644"/></linearGradient>
+  <linearGradient id="face" x1=".18" y1=".28" x2=".77" y2=".7"><stop stop-color="#c8f9ea"/><stop offset=".53" stop-color="#285968"/><stop offset="1" stop-color="#103946"/></linearGradient>
+  <linearGradient id="lower" x2=".67" y2=".3"><stop stop-color="#99e8dc"/><stop offset=".53" stop-color="#417283"/><stop offset="1" stop-color="#0f2a3d"/></linearGradient>
+  <linearGradient id="ray" x2="1" y2="0"><stop stop-color="#448783"/><stop offset=".53" stop-color="#b8f1df"/><stop offset="1" stop-color="#fffddb"/></linearGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#88c8c3" opacity=".32"/></pattern>
+  <clipPath id="bounds"><rect width="1080" height="326" rx="22"/></clipPath>
+  <clipPath id="front"><path d="M555 277 704 52 834 277Z"/></clipPath>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .pulse{animation:travel 4.6s cubic-bezier(.45,0,.55,1) 1 both}
+      @keyframes travel{from{stroke-dashoffset:128}to{stroke-dashoffset:-1200}}
+    }
+  </style>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1080" height="326" fill="url(#bg)"/>
+<path fill="url(#dots)" d="M461 0H1080V326H461Z"/>
+<g transform="translate(715 167)" fill="none" stroke="#8dd6ca">
+ <circle r="143" opacity=".29"/><circle r="126" opacity=".22" stroke-dasharray="3 6"/>
+ <path d="M0.0 143.0L0.0 154.0M10.0 142.7L10.3 146.6M19.9 141.6L20.5 145.6M29.7 139.9L30.6 143.8M39.4 137.5L40.5 141.3M48.9 134.4L52.7 144.7M58.2 130.6L59.8 134.3M67.1 126.3L69.0 129.8M75.8 121.3L77.9 124.7M84.1 115.7L86.4 118.9M91.9 109.5L99.0 118.0M99.3 102.9L102.1 105.7M106.3 95.7L109.2 98.4M112.7 88.0L115.8 90.5M118.6 80.0L121.9 82.2M123.8 71.5L133.4 77.0M128.5 62.7L132.1 64.4M132.6 53.6L136.3 55.1M136.0 44.2L139.8 45.4M138.8 34.6L142.6 35.6M140.8 24.8L151.7 26.7M142.2 14.9L146.2 15.4M142.9 5.0L146.9 5.1M142.9 -5.0L146.9 -5.1M142.2 -14.9L146.2 -15.4M140.8 -24.8L151.7 -26.7M138.8 -34.6L142.6 -35.6M136.0 -44.2L139.8 -45.4M132.6 -53.6L136.3 -55.1M128.5 -62.7L132.1 -64.4M123.8 -71.5L133.4 -77.0M118.6 -80.0L121.9 -82.2M112.7 -88.0L115.8 -90.5M106.3 -95.7L109.2 -98.4M99.3 -102.9L102.1 -105.7M91.9 -109.5L99.0 -118.0M84.1 -115.7L86.4 -118.9M75.8 -121.3L77.9 -124.7M67.1 -126.3L69.0 -129.8M58.2 -130.6L59.8 -134.3M48.9 -134.4L52.7 -144.7M39.4 -137.5L40.5 -141.3M29.7 -139.9L30.6 -143.8M19.9 -141.6L20.5 -145.6M10.0 -142.7L10.3 -146.6M0.0 -143.0L0.0 -154.0M-10.0 -142.7L-10.3 -146.6M-19.9 -141.6L-20.5 -145.6M-29.7 -139.9L-30.6 -143.8M-39.4 -137.5L-40.5 -141.3M-48.9 -134.4L-52.7 -144.7M-58.2 -130.6L-59.8 -134.3M-67.1 -126.3L-69.0 -129.8M-75.8 -121.3L-77.9 -124.7M-84.1 -115.7L-86.4 -118.9M-91.9 -109.5L-99.0 -118.0M-99.3 -102.9L-102.1 -105.7M-106.3 -95.7L-109.2 -98.4M-112.7 -88.0L-115.8 -90.5M-118.6 -80.0L-121.9 -82.2M-123.8 -71.5L-133.4 -77.0M-128.5 -62.7L-132.1 -64.4M-132.6 -53.6L-136.3 -55.1M-136.0 -44.2L-139.8 -45.4M-138.8 -34.6L-142.6 -35.6M-140.8 -24.8L-151.7 -26.7M-142.2 -14.9L-146.2 -15.4M-142.9 -5.0L-146.9 -5.1M-142.9 5.0L-146.9 5.1M-142.2 14.9L-146.2 15.4M-140.8 24.8L-151.7 26.7M-138.8 34.6L-142.6 35.6M-136.0 44.2L-139.8 45.4M-132.6 53.6L-136.3 55.1M-128.5 62.7L-132.1 64.4M-123.8 71.5L-133.4 77.0M-118.6 80.0L-121.9 82.2M-112.7 88.0L-115.8 90.5M-106.3 95.7L-109.2 98.4M-99.3 102.9L-102.1 105.7M-91.9 109.5L-99.0 118.0M-84.1 115.7L-86.4 118.9M-75.8 121.3L-77.9 124.7M-67.1 126.3L-69.0 129.8M-58.2 130.6L-59.8 134.3M-48.9 134.4L-52.7 144.7M-39.4 137.5L-40.5 141.3M-29.7 139.9L-30.6 143.8M-19.9 141.6L-20.5 145.6M-10.0 142.7L-10.3 146.6" opacity=".45"/>
+</g>
+<g font-family="Segoe UI,Helvetica Neue,Arial,sans-serif">
+ <text x="51" y="152" fill="#edfaf7" font-size="98" letter-spacing="-4.7" font-weight="600">rainnagel</text>
+ <text x="58" y="283" font-size="34" fill="#b9ded7" letter-spacing=".35">Optics and code</text>
+</g>
+<g stroke-linejoin="round" stroke-width="1.35">
+ <path fill="url(#right)" stroke="#9cdae3" d="M704 52 765 29 892 245 834 277Z"/>
+ <path fill="url(#left)" stroke="#addde0" d="M555 277 704 52 765 29 617 245Z"/>
+ <path fill="url(#lower)" stroke="#83bfb7" d="M555 277 617 245H892L834 277Z"/>
+ <path fill="url(#face)" fill-opacity=".82" stroke="#c5f5ea" d="M555 277 704 52 834 277Z"/>
+ <path d="M565 272 704 62 825 272Z" fill="none" stroke="#e1fff4" stroke-opacity=".3"/>
+</g>
+<g clip-path="url(#front)" stroke="#c3f5ec" opacity=".16">
+ <path d="M586 278l154-245"/><path d="M589 278l154-245"/><path d="M592 278l154-245"/><path d="M595 278l154-245"/><path d="M598 278l154-245"/><path d="M601 278l154-245"/><path d="M604 278l154-245"/><path d="M607 278l154-245"/><path d="M610 278l154-245"/><path d="M613 278l154-245"/><path d="M616 278l154-245"/><path d="M619 278l154-245"/><path d="M622 278l154-245"/><path d="M625 278l154-245"/><path d="M628 278l154-245"/><path d="M631 278l154-245"/>
+</g>
+<g stroke="url(#ray)"><path d="M0 237 603 204" stroke-width="2.6"/><path d="M0 237 603 204" stroke-width="9" opacity=".11"/></g>
+<path fill="#fffdd8" d="M602 202 769 162 774 170 604 206Z"/>
+<path fill="#ff767d" fill-opacity=".89" d="M768 162L1082 170V184.5L768.5 163Z"/>
+<path fill="#ff9f64" fill-opacity=".89" d="M768.5 162.8L1082 184V198.5L769 163.8Z"/>
+<path fill="#ffcb71" fill-opacity=".89" d="M769 163.6L1082 198V212.5L769.5 164.6Z"/>
+<path fill="#f5df85" fill-opacity=".89" d="M769.5 164.4L1082 212V226.5L770 165.4Z"/>
+<path fill="#bfe990" fill-opacity=".89" d="M770 165.2L1082 226V240.5L770.5 166.2Z"/>
+<path fill="#73e2b8" fill-opacity=".89" d="M770.5 166L1082 240V254.5L771 167Z"/>
+<path fill="#5dd9e3" fill-opacity=".89" d="M771 166.8L1082 254V268.5L771.5 167.8Z"/>
+<path fill="#6ac4fa" fill-opacity=".89" d="M771.5 167.6L1082 268V282.5L772 168.6Z"/>
+<path fill="#869afe" fill-opacity=".89" d="M772 168.4L1082 282V296.5L772.5 169.4Z"/>
+<path fill="#ba92fd" fill-opacity=".89" d="M772.5 169.2L1082 296V310.5L773 170.2Z"/>
+<g fill="none" stroke="#effff7">
+ <path d="M704 52 834 277M704 52 765 29" stroke-width="1.5"/>
+ <path class="pulse" d="M0 237 603 204 771 166 1080 235" stroke-width="4" stroke-dasharray="108 1500"/>
+</g>
+<g fill="#fffde4"><circle cx="603" cy="204" r="3.6"/><circle cx="771" cy="166" r="5"/></g>
+</g></svg>

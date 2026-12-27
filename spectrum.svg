@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 250" width="1050" height="250" role="img" aria-label="rainnagel — Optics and code">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#ddfff5" stop-opacity=".83"/>
+      <stop offset=".66" stop-color="#b3dfd6" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#95d5c8" stop-opacity=".55"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#84b6ac" opacity=".24"/>
+    </pattern>
+  </defs>
+  <rect width="1050" height="250" rx="16" fill="#0b2827"/>
+  <path fill="url(#grid)" d="M395 0H1050V237H395Z"/>
+  <g fill="none" stroke="#76b7a4" opacity=".43">
+    <circle cx="685" cy="116" r="95"/>
+    <circle cx="685" cy="116" r="118" stroke-dasharray="2 7"/>
+    <path d="M685 8V218M485 113H1030" stroke-dasharray="6 5"/>
+    <path d="M38 226v-10 M56 226v-4 M74 226v-4 M92 226v-4 M110 226v-4 M128 226v-10 M146 226v-4 M164 226v-4 M182 226v-4 M200 226v-4 M218 226v-10 M236 226v-4 M254 226v-4 M272 226v-4 M290 226v-4 M308 226v-10 M326 226v-4 M344 226v-4 M362 226v-4 M380 226v-4 M398 226v-10 M416 226v-4 M434 226v-4 M452 226v-4 M470 226v-4 M488 226v-10 M506 226v-4 M524 226v-4 M542 226v-4 M560 226v-4 M578 226v-10 M596 226v-4 M614 226v-4 M632 226v-4 M650 226v-4 M668 226v-10 M686 226v-4 M704 226v-4 M722 226v-4 M740 226v-4 M758 226v-10 M776 226v-4 M794 226v-4 M812 226v-4 M830 226v-4 M848 226v-10 M866 226v-4 M884 226v-4 M902 226v-4 M920 226v-4 M938 226v-10 M956 226v-4 M974 226v-4 M992 226v-4 M1010 226v-4"/>
+  </g>
+  <g stroke="#b9f3e4" stroke-linejoin="round">
+    <path d="M568 194L677 33 720 19 611 180Z" fill="#356b64"/>
+    <path d="M677 33L720 19 826 180 782 194Z" fill="#244945"/>
+    <path d="M568 194L677 33 782 194Z" fill="url(#glass)" stroke-width="2"/>
+    <path d="M568 194L611 180H826" fill="none" opacity=".55"/>
+  </g>
+  <path fill="#fff3ce" d="M428 91L635 94 762 103V113L635 100Z"/>
+  <g opacity=".96">
+    <path fill="#f4836b" d="M762 103L1050 110V124.5L762 104.5Z"/>
+    <path fill="#ffae61" d="M762 104.25L1050 124V138.5L762 105.75Z"/>
+    <path fill="#f5d46d" d="M762 105.5L1050 138V152.5L762 107Z"/>
+    <path fill="#b3db88" d="M762 106.75L1050 152V166.5L762 108.25Z"/>
+    <path fill="#62dcc4" d="M762 108L1050 166V180.5L762 109.5Z"/>
+    <path fill="#63bce1" d="M762 109.25L1050 180V194.5L762 110.75Z"/>
+    <path fill="#92a9f2" d="M762 110.5L1050 194V208.5L762 112Z"/>
+    <path fill="#b995ec" d="M762 111.75L1050 208V222.5L762 113.25Z"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="43" y="126" font-size="82" font-weight="650" letter-spacing="-4" fill="#effbf5">rainnagel</text>
+    <text x="48" y="169" font-size="23" letter-spacing="1.2" fill="#aad6cd">Optics and code</text>
+  </g>
+</svg>
